@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hadith API Frontend</title>
+    <style>
+        body { font-family: system-ui, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; }
+        h1, h2, h3 { color: #333; }
+        .card { border: 1px solid #ddd; padding: 15px; margin-bottom: 10px; border-radius: 8px; }
+        .book-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; }
+        .book-item { background: #f9f9f9; padding: 15px; border-radius: 8px; cursor: pointer; border: 1px solid #eee; text-align: center; }
+        .book-item:hover { background: #eee; }
+        .hadith-text { font-size: 1.2rem; margin-bottom: 10px; color: #006400; font-family: "Traditional Arabic", serif; }
+        .back-btn { display: inline-block; margin-bottom: 20px; padding: 8px 16px; background: #333; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        .pagination { display: flex; justify-content: center; gap: 10px; margin-top: 20px; }
+        button { padding: 8px 16px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+</body>
+</html>
